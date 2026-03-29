@@ -1,0 +1,23 @@
+# PDQ-Report-Scripts Git Ignore
+
+# 🔒 Sensitive Data (PRIVATE - DO NOT COMMIT)
+_Archive/
+Cache/
+Config/device-data-config.json
+_Local/
+
+# 📁 Local User Files
+*.backup.json
+*.local
+
+# 📄 Generated Reports
+*.html
+*.csv
+*.xml
+
+# 🛠️ Development & IDE
+.history/
+.vscode/
+.gitattributes
+.DS_Store
+.claude/

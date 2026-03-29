@@ -1,0 +1,22 @@
+{
+  "vendors": [
+    "ADAPT*",
+    "Autodesk*",
+    "Bentley*",
+    "Bluebeam*",
+    "CFS*",
+    "Computers and Structures*",
+    "Dayton*",
+    "DiRoots*",
+    "Ensoltech*",
+    "Enercalc*",
+    "Ideate*",
+    "Integrity Software*",
+    "PTC*",
+    "pyRevitLabs",
+    "Speckle*",
+    "Splashtop*",
+    "StructurePoint*",
+    "Trimble*"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "NCentral": {
+    "JWT": "YOUR_JWT_TOKEN_HERE",
+    "ServerFQDN": "n-central.yourdomain.com",
+    "CustomerName": "Your Client Name (e.g. Acme Corp)"
+  },
+  "Dell": {
+    "WarrantyEndpoint": "https://apigtwb2c.us.dell.com/PROD/sbil/eapi/v5/asset-entitlements",
+    "ClientID": "YOUR_DELL_CLIENT_ID",
+    "ClientSecret": "YOUR_DELL_CLIENT_SECRET",
+    "TokenEndpoint": "https://apigtwb2c.us.dell.com/auth/oauth/v2/token"
+  },
+  "Cache": {
+    "MaxAgeHours": 24,
+    "LastUpdate": null
+  }
+}
