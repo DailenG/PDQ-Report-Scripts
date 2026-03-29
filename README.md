@@ -1,5 +1,7 @@
 # PDQ Inventory Reporting Scripts
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/DailenG/PDQ-Report-Scripts)
+
 > Automated inventory reporting with N-Central and Dell warranty integration for enhanced device tracking and compliance.
 
 ## Quick Start
